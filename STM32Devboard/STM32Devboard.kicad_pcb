@@ -7903,7 +7903,7 @@
 		(descr "Terminal Block Xinya XY308-2.54-4P, 4 pins, pitch 2.54mm, size 10.7x6.5mm, drill diameter 1.2mm, pad diameter 2mm, http://www.xinyaelectronic.com/product/xy308-254")
 		(tags "THT Terminal Block Xinya XY308-2.54-4P pitch 2.54mm size 10.7x6.5mm drill 1.2mm pad 2mm")
 		(property "Reference" "J6"
-			(at 10.5 -0.1 180)
+			(at 10.45 2.7 180)
 			(layer "F.SilkS")
 			(uuid "9e988bb5-c86a-45d3-9b1f-b2fe33771e69")
 			(effects
@@ -11397,7 +11397,7 @@
 		(descr "Terminal Block Xinya XY308-2.54-5P, 5 pins, pitch 2.54mm, size 13.2x6.5mm, drill diameter 1.2mm, pad diameter 2mm, http://www.xinyaelectronic.com/product/xy308-254")
 		(tags "THT Terminal Block Xinya XY308-2.54-5P pitch 2.54mm size 13.2x6.5mm drill 1.2mm pad 2mm")
 		(property "Reference" "J8"
-			(at 5.08 -4.22 0)
+			(at -3.03 -2.85 0)
 			(layer "F.SilkS")
 			(uuid "7d66d946-0006-4c1f-a6b2-55f9c3de6275")
 			(effects
