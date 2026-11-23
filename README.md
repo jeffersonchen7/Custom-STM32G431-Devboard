@@ -1,8 +1,8 @@
 # Custom STM32G431 Development Board
 
-A custom STM32G431 board I designed to run my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb) for the University of Toronto Supermileage Team (UTSM). It replaces the off-the-shelf microcontroller boards I used before (Raspberry Pi Pico H, then NUCLEO-G431KB). Each motor-control signal has its own screw terminal, and the sensor inputs are filtered on the board.
+I started this project because I wanted to learn about embedded hardware, and also this board can integrate alongside my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb) project down the line.
 
-I designed it myself, from schematic and component selection through PCB layout and manufacturing files.
+For this project I found Phil's Lab online tutorials and the official ST Microelectronics data sheets to be helpful resources.
 
 **Result:** wired to my V1 motor controller in place of its Pico H, the board **ran the motor** using my trapezoidal (six-step) commutation firmware, in the DRV8353RH's 3x PWM mode. This confirmed the PWM and Hall-sensor pins work on real hardware.
 
