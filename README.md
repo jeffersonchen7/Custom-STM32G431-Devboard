@@ -13,7 +13,7 @@ For this project I found Phil's Lab online tutorials and the official STMicroele
 | | |
 | --- | --- |
 | Board | 2-layer PCB, 52 × 40 mm, assembled by JLCPCB |
-| Microcontroller | [STM32G431CBT6](https://www.st.com/en/microcontrollers-microprocessors/stm32g431cb.html), Arm Cortex-M4F at 170 MHz |
+| Microcontroller | [STM32G431CBT6](https://www.st.com/en/microcontrollers-microprocessors/stm32g431cb.html), Arm Cortex-M4F at 170 MHz, 48 L |
 | Motor-control I/O | Six complementary PWM outputs (TIM1), three Hall inputs (TIM3), throttle ADC input, SPI to the gate driver |
 | Other interfaces | CAN bus (SN65HVD230), I²C, USB-C with ESD protection, SWD debug |
 | Power | 5 V from USB-C or a screw terminal, diode-ORed, with a 3.3 V LDO |
