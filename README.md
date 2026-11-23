@@ -1,8 +1,8 @@
 # Custom STM32G431 Development Board
 
-I started this project because I wanted to learn about embedded hardware, and also this board can integrate alongside my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb) project down the line.
+I started this project because I wanted to learn about embedded hardware and microcontrollers. Additionally, I picked the STM32G431 chip since it is specifically designed for motor control, and so that this board can eventually integrate alongside my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb).
 
-For this project I found Phil's Lab online tutorials and the official ST Microelectronics data sheets to be helpful resources.
+For this project I found Phil's Lab online tutorials and the official STMicroelectronics data sheets to be helpful resources.
 
 **Result:** wired to my V1 motor controller in place of its Pico H, the board **ran the motor** using my trapezoidal (six-step) commutation firmware, in the DRV8353RH's 3x PWM mode. This confirmed the PWM and Hall-sensor pins work on real hardware.
 
