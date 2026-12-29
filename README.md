@@ -4,7 +4,7 @@ I started this project because I wanted to learn about embedded hardware and mic
 
 For this project I found Phil's Lab online tutorials and the STMicroelectronics datasheets to be the most valuable resources.
 
-I validated the board by using it to run V1.3 of my motor controller, which spun a 24 V BLDC motor. (Both boards used screw terminals so I was able to connect the dev board nicely in place of the Pico H). I also used it to feed digital test signals into my FPGA logic analyzer.
+I validated the board by using it to run V1.3 of my motor controller, which spun a 24 V BLDC motor. (Both boards used screw terminals so I was able to connect them nicely. The dev board replaced the Pico H). I also used it to feed digital test signals into my FPGA logic analyzer.
 
 ![Devboard, KiCad 3D render](docs/board-top.png)
 
