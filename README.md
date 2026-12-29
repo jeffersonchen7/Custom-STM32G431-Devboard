@@ -1,6 +1,6 @@
 # Custom STM32G431 Development Board
 
-I started this project because I wanted to learn about embedded hardware and microcontrollers. I picked to build my dev board around the STM32G431 chip since it is specifically designed for motor control, and that eventually this board can integrate alongside my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb).
+I started this project because I wanted to learn about embedded hardware and microcontrollers. I built it around the STM32G431chip since it is specifically designed for motor control, and that eventually this board can integrate alongside my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb).
 
 For this project I found Phil's Lab online tutorials and the STMicroelectronics datasheets to be the most valuable resources. 
 
