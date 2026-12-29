@@ -2,7 +2,9 @@
 
 I started this project because I wanted to learn about embedded hardware and microcontrollers. I built it around the STM32G431chip since it is specifically designed for motor control, and that eventually this board can integrate alongside my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb).
 
-For this project I found Phil's Lab online tutorials and the STMicroelectronics datasheets to be the most valuable resources. 
+For this project I found Phil's Lab online tutorials and the STMicroelectronics datasheets to be the most valuable resources.
+
+I validated the board by using it to run V1.3 of my motor controller, which spun a 24 V BLDC motor. (Both boards used screw terminals so I was able to connect the dev board nicely in place of the Pico H). I also used it to feed digital test signals into my FPGA logic analyzer.
 
 ![Devboard, KiCad 3D render](docs/board-top.png)
 
