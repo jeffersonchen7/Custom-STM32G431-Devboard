@@ -1,12 +1,12 @@
 # Custom STM32G431 Development Board
 
-I started this project because I wanted to learn about embedded hardware and microcontrollers. I built it around the STM32G431chip since it is specifically designed for motor control, and that eventually this board can integrate alongside my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb).
+I started this project because I wanted to learn about embedded hardware and microcontrollers. I built it around the STM32G431 chip since it is specifically designed for motor control, and I want this board to eventually integrate with my [BLDC motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb).
 
 For this project I found Phil's Lab online tutorials and the STMicroelectronics datasheets to be the most valuable resources.
 
-I validated the board by using it to run [V1.3 of my motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb/tree/v1.3), which spun a 24 V BLDC motor. (Both boards used screw terminals so I was able to connect them nicely. The dev board replaced the Pico H). I also used it to feed digital test signals into my [FPGA logic analyzer](https://github.com/jeffersonchen7/FPGA-Mixed-Signal-Oscilloscope).
-
 ![Devboard, KiCad 3D render](docs/board-top.png)
+
+I tested the board by using it to run [V1.3 of my motor controller](https://github.com/jeffersonchen7/bldc-motorcontroller-pcb/tree/v1.3), which spun a 24 V BLDC motor. (Both boards used screw terminals so I was able to connect them nicely. The dev board replaced the Pico H). I also used it to feed digital test signals into my [FPGA logic analyzer](https://github.com/jeffersonchen7/FPGA-Mixed-Signal-Oscilloscope).
 
 ## At a glance
 
