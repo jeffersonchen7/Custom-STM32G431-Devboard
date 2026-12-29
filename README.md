@@ -24,4 +24,3 @@ Design files are in [`STM32Devboard/`](STM32Devboard/): the [schematic](STM32Dev
 ## Next steps
 
 - Drive the V4 vehicle controller (DRV8353RS), using 6x PWM mode and SPI configuration
-- Test USB, I²C and CAN
